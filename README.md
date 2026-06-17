@@ -28,3 +28,4 @@ show that BUDD-Net effectively alleviates regional fragmentation
 and boundary adhesion. Compared with the baseline, BUDD-Net
 improves mIoU by 3.75, 1.79 percentage points on Vaihingen,
 Potsdam respectively. 
+<img width="2719" height="1484" alt="fig2" src="https://github.com/user-attachments/assets/76363c7d-11c7-4af8-977a-f50afce98932" />
